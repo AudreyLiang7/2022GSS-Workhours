@@ -69,7 +69,7 @@ Both required views use [ShowMyData’s Correlation: Multiple Measures app](http
 
 The dashboard links open the public app; they do not restore a saved data session. For both exports, use point size 11, jitter 50, and opacity 18. Show data in the upper/right panels and statistics in the lower/left panels, including n and 95% confidence intervals. Color by correlation strength using purple, show two statistic digits, and fit both straight lines and splines with smoothness 50.
 
-The [additional three-variable matrix](figures/showmydata/hours_autonomy_satisfaction.png) uses the first three columns of the same file. Python reproduces the input data, correlations, and substantive poster plots; final cosmetic edits may differ.
+The [additional three-variable matrix] in the poster uses the first three columns of the same file. Python reproduces the input data, correlations, and substantive poster plots; final cosmetic edits may differ.
 
 ## Data and files
 
