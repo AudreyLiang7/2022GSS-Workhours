@@ -77,8 +77,8 @@ The [additional three-variable matrix] in the poster uses the first three column
 | --- | --- |
 | `code/` | Python scripts supporting the notebook |
 | `data/` | Necessary GSS source columns, the analytic sample, and ShowMyData input |
-| `figures/showmydata/` | Official ShowMyData exports used in the poster and notebook |
-| `results/` | Three CSV files that let Shiny start without rerunning Python |
+| `showmydata/` | Official ShowMyData exports used in the poster and notebook |
+| `additional files for shiny/` | Three CSV files that let Shiny start without rerunning Python |
 | `shiny_app/` | R app code and regional geometry |
 
 The source is the [NORC GSS 2022 Stata release](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2022_stata.zip). The included source extract retains only the 13 columns needed for this project, while preserving all 4,149 records so the exclusions and survey-based regional intervals can be reproduced. Cleaning yields 1,744 complete-case workers and excludes 202 eligible workers missing a core measure. The models use an 80/20 training/test split with seed 340. Variable definitions and analytical decisions appear in the notebook.
